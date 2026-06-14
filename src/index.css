@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Global Theme variables and class utilities for full FarmConnect adaptive dark/light experience */
+:root {
+  --bg-main: #F4F6F0;
+  --bg-card: #ffffff;
+  --text-main: #1B4332;
+  --text-muted: #4b5563;
+  --border-color: #e5e7eb;
+  --primary-green: #2D5A27;
+  --accent-brown: #8B5E3C;
+}
+
+/* Theme adaptation when html has .dark class */
+html.dark {
+  --bg-main: #121212;
+  --bg-card: #1e1e1e;
+  --text-main: #e0e0e0;
+  --text-muted: #a1a1aa;
+  --border-color: #2e2e2e;
+  --primary-green: #4ade80; /* lighter green for higher contrast */
+  --accent-brown: #fbbf24;  /* warm amber for dark contrast */
+}
+
+/* 1. Global tag defaults for dark mode */
+.dark body,
+.dark html {
+  background-color: #121212 !important;
+  color: #e0e0e0 !important;
+}
+
+/* 2. Generic containers and Cards Background */
+.dark .bg-white,
+.dark [class*="bg-white"] {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+}
+
+.dark .bg-\[\#F4F6F0\],
+.dark [class*="bg-[#F4F6F0]"] {
+  background-color: #121212 !important;
+  color: #e0e0e0 !important;
+}
+
+.dark .bg-\[\#F2E8CF\],
+.dark [class*="bg-[#F2E8CF]"] {
+  background-color: #2a251e !important;
+}
+
+.dark .bg-\[\#E8EDDF\],
+.dark [class*="bg-[#E8EDDF]"] {
+  background-color: #242921 !important;
+}
+
+.dark .bg-\[\#F9FBF7\],
+.dark [class*="bg-[#F9FBF7]"] {
+  background-color: #1a2515 !important;
+}
+
+.dark .bg-\[\#DDE5B6\],
+.dark [class*="bg-[#DDE5B6]"] {
+  background-color: #1f2719 !important;
+}
+
+/* Also target tailwind standard dark grey/slate/gray backgrounds to look premium */
+.dark .bg-gray-50,
+.dark .bg-gray-100 {
+  background-color: #1a1a1a !important;
+}
+
+.dark .bg-emerald-50 {
+  background-color: #15291e !important;
+}
+
+/* 3. Text colors & accents */
+.dark .text-\[\#1B4332\],
+.dark [class*="text-[#1B4332]"] {
+  color: #e0e0e0 !important;
+}
+
+.dark .text-\[\#2D5A27\],
+.dark [class*="text-[#2D5A27]"] {
+  color: #4ade80 !important;
+}
+
+.dark .text-\[\#8B5E3C\],
+.dark [class*="text-[#8B5E3C]"] {
+  color: #fbbf24 !important;
+}
+
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-gray-700,
+.dark .text-gray-600 {
+  color: #e0e0e0 !important;
+}
+
+.dark .text-gray-500,
+.dark .text-gray-400 {
+  color: #a1a1aa !important;
+}
+
+.dark .text-black {
+  color: #ffffff !important;
+}
+
+/* 4. Borders adjustments */
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-gray-400,
+.dark .border-gray-500 {
+  border-color: #2e2e2e !important;
+}
+
+.dark .border-\[\#2D5A27\],
+.dark [class*="border-[#2D5A27]"] {
+  border-color: #4ade80 !important;
+}
+
+.dark .border-\[\#8B5E3C\],
+.dark .border-\[\#8B5E3C\]\/30,
+.dark [class*="border-[#8B5E3C]"] {
+  border-color: #fbbf24 !important;
+}
+
+.dark .border-\[\#E8EDDF\],
+.dark [class*="border-[#E8EDDF]"] {
+  border-color: #2e2e2e !important;
+}
+
+.dark .border-\[\#DDE5B6\],
+.dark [class*="border-[#DDE5B6]"] {
+  border-color: #2e2e2e !important;
+}
+
+/* 5. Inputs, inputs labels, Select box dropdown options, buttons */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #18181b !important;
+  color: #ffffff !important;
+  border-color: #2e2e2e !important;
+}
+
+.dark input::placeholder {
+  color: #52525b !important;
+}
+
+.dark option {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Active verification steps label adjustments */
+.dark .bg-emerald-50.border-emerald-200 {
+  background-color: #15291e !important;
+  border-color: #22c55e !important;
+}
+
+.dark .text-emerald-950 {
+  color: #ffffff !important;
+}
+
+.dark .text-emerald-700 {
+  color: #4ade80 !important;
+}
+
+/* Admin Center lock page background adjustments */
+.dark #admin_gate_locked {
+  background-color: #1a1515 !important;
+  border-color: #ef4444 !important;
+}
+
+.dark .text-rose-950 {
+  color: #fca5a5 !important;
+}
+
+.dark .bg-orange-50 {
+  background-color: #2c1a0f !important;
+}
+
+.dark .text-orange-950 {
+  color: #fdbb2d !important;
+}
+
+.dark .bg-blue-50 {
+  background-color: #111d2e !important;
+}
+
+.dark .text-blue-950 {
+  color: #60a5fa !important;
+}
+
+/* Custom interactive popups/drawers/menus */
+.dark #notif_menu,
+.dark #notif_menu * {
+  color: #e0e0e0;
+}
+
+.dark div[id*="notif_menu"] {
+  background-color: #1e1e1e !important;
+  border-color: #333333 !important;
+}
+
+/* 6. Chart elements matching */
+.dark svg path[stroke="#2D5A27"] {
+  stroke: #4ade80 !important;
+}
+
+.dark svg stop[stopColor="#2D5A27"] {
+  stop-color: #4ade80 !important;
+}
+
+.dark svg stop[stopColor="#2D5A27"] {
+  stop-color: #4ade80 !important;
+}
+
+/* 7. Star review coloring */
+.dark .text-amber-500 {
+  color: #fbbf24 !important;
+}
+
+/* 8. RTL Mirror & Alignment Utilities */
+html[dir="rtl"] .rtl-mirror {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .text-left {
+  text-align: right !important;
+}
+
+html[dir="rtl"] .text-right {
+  text-align: left !important;
+}
+
+

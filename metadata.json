@@ -1,0 +1,8 @@
+{
+  "name": "FarmConnect",
+  "description": "Connecting Nigerian farmers, buyers, and transporters with AI price suggestions, agricultural demand trends, and perishability-backed shipping matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
